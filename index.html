@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Amel Adelia — Business Development</title>
+<meta name="description" content="Amel Adelia — Business Development professional with 4+ years driving B2B growth, strategic prospecting, and pipeline building across F&B, Beauty, Retail, FMCG, and Corporate sectors." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FBF8F1;
+    --bg-alt: #F2EBDA;
+    --ink: #0F1B2D;
+    --ink-2: #1B2845;
+    --ink-soft: #4A5567;
+    --accent: #B8924A;
+    --accent-deep: #8C6D2F;
+    --accent-soft: #E8DCC0;
+    --line: #E0D9CB;
+    --white: #FFFFFF;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .serif { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+  a { color: inherit; text-decoration: none; }
+
+  /* NAV */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(251, 248, 241, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner { display: flex; justify-content: space-between; align-items: center; padding: 18px 28px; max-width: 1120px; margin: 0 auto; }
+  .logo { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; letter-spacing: 0.02em; color: var(--ink); }
+  .nav-right { display: flex; gap: 28px; align-items: center; }
+  .nav-links { display: flex; gap: 28px; }
+  .nav-links a { font-size: 14px; color: var(--ink-soft); transition: color 0.2s; }
+  .nav-links a:hover { color: var(--accent); }
+  .lang-toggle {
+    display: inline-flex; gap: 0;
+    border: 1px solid var(--line); border-radius: 50px;
+    overflow: hidden; font-size: 12px; font-weight: 500;
+  }
+  .lang-toggle button {
+    background: transparent; border: none; cursor: pointer;
+    padding: 6px 12px; color: var(--ink-soft); font: inherit;
+    transition: all 0.2s;
+  }
+  .lang-toggle button.active { background: var(--ink); color: var(--bg); }
+  @media (max-width: 720px) { .nav-links { display: none; } }
+
+  /* HERO */
+  .hero { padding: 80px 0 90px; }
+  .hero-grid {
+    display: grid; grid-template-columns: 1.3fr 1fr;
+    gap: 64px; align-items: center;
+  }
+  @media (max-width: 880px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .hero-photo-wrap { order: -1; max-width: 320px; margin: 0 auto; }
+  }
+  .hero-eyebrow {
+    display: inline-block; font-size: 12px; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--accent-deep); margin-bottom: 20px;
+    font-weight: 600;
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(44px, 6.5vw, 76px);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin-bottom: 24px;
+    color: var(--ink);
+  }
+  .hero h1 em { font-style: italic; color: var(--accent); }
+  .hero p.lead {
+    font-size: clamp(16px, 1.7vw, 18px);
+    color: var(--ink-soft);
+    max-width: 560px;
+    margin-bottom: 36px;
+  }
+  .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 13px 24px; border-radius: 50px;
+    font-size: 14px; font-weight: 500;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+    cursor: pointer;
+  }
+  .btn-primary { background: var(--ink); color: var(--bg); }
+  .btn-primary:hover { background: var(--accent); }
+  .btn-secondary { border-color: var(--ink); color: var(--ink); }
+  .btn-secondary:hover { background: var(--ink); color: var(--bg); }
+
+  /* HERO PHOTO */
+  .hero-photo-wrap {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px -30px rgba(15, 27, 45, 0.35);
+  }
+  .hero-photo-wrap::before {
+    content: '';
+    position: absolute; inset: -14px -14px auto auto;
+    width: 70%; height: 70%;
+    background: var(--accent-soft);
+    border-radius: 12px;
+    z-index: -1;
+  }
+  .hero-photo-wrap::after {
+    content: '';
+    position: absolute; inset: auto auto -14px -14px;
+    width: 50%; height: 40%;
+    border: 2px solid var(--accent);
+    border-radius: 12px;
+    z-index: -1;
+  }
+  .hero-photo-frame {
+    position: relative;
+    width: 100%; height: 100%;
+    background: var(--bg-alt);
+  }
+  .hero-photo-frame img {
+    width: 100%; height: 100%;
+    object-fit: cover; object-position: center 20%;
+    display: block;
+  }
+  .hero-photo-fallback {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 12px;
+    background: linear-gradient(135deg, var(--ink-2), var(--ink));
+    color: var(--accent-soft);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px; font-weight: 500;
+    letter-spacing: 0.05em;
+  }
+  .hero-photo-fallback small {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 400; letter-spacing: 0.15em;
+    color: rgba(232, 220, 192, 0.6);
+    text-transform: uppercase;
+  }
+
+  /* STATS */
+  .stats {
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 56px 0;
+    background: var(--ink);
+    color: var(--bg);
+  }
+  .stats-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 32px; text-align: center;
+  }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(40px, 5vw, 56px);
+    font-weight: 500; color: var(--accent);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 12px; color: rgba(251, 248, 241, 0.65);
+    margin-top: 12px; letter-spacing: 0.12em; text-transform: uppercase;
+  }
+  @media (max-width: 720px) { .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; } }
+
+  /* SECTION */
+  section.block { padding: 100px 0; }
+  .section-eyebrow {
+    font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--accent-deep); font-weight: 600; margin-bottom: 16px;
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(34px, 4.5vw, 50px);
+    font-weight: 500; line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin-bottom: 48px;
+    max-width: 760px;
+    color: var(--ink);
+  }
+  .section-title em { color: var(--accent); font-style: italic; }
+
+  /* ABOUT */
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 80px; align-items: start;
+  }
+  .about-grid p { font-size: 16px; color: var(--ink-soft); margin-bottom: 18px; }
+  .about-grid p strong { color: var(--ink); font-weight: 600; }
+  @media (max-width: 800px) { .about-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+  /* CASE STUDIES */
+  .cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  @media (max-width: 800px) { .cases { grid-template-columns: 1fr; } }
+  .case {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 36px;
+    transition: all 0.3s ease;
+  }
+  .case:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 24px 50px -24px rgba(15, 27, 45, 0.18); }
+  .case-tag {
+    display: inline-block;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--accent-deep); padding: 5px 12px;
+    background: var(--accent-soft); border-radius: 20px;
+    margin-bottom: 18px; font-weight: 600;
+  }
+  .case h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px; font-weight: 600;
+    margin-bottom: 14px; line-height: 1.25; color: var(--ink);
+  }
+  .case p { font-size: 15px; color: var(--ink-soft); margin-bottom: 22px; }
+  .case-result {
+    border-top: 1px solid var(--line);
+    padding-top: 18px; margin-top: 4px;
+    display: flex; gap: 24px; flex-wrap: wrap;
+  }
+  .case-result div span {
+    display: block; font-family: 'Cormorant Garamond', serif;
+    font-size: 28px; color: var(--accent); font-weight: 600; line-height: 1;
+  }
+  .case-result div small {
+    font-size: 11px; color: var(--ink-soft);
+    letter-spacing: 0.06em; text-transform: uppercase;
+  }
+
+  /* TESTIMONIALS */
+  .testimonials-section { background: var(--ink); color: var(--bg); }
+  .testimonials-section .section-eyebrow { color: var(--accent); }
+  .testimonials-section .section-title { color: var(--bg); }
+  .testimonials-section .section-title em { color: var(--accent); }
+  .testimonials { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  @media (max-width: 880px) { .testimonials { grid-template-columns: 1fr; } }
+  .quote {
+    background: rgba(251, 248, 241, 0.04);
+    border: 1px solid rgba(251, 248, 241, 0.1);
+    border-radius: 16px;
+    padding: 32px;
+    position: relative;
+  }
+  .quote::before {
+    content: '"';
+    position: absolute; top: 8px; left: 24px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px; color: var(--accent);
+    line-height: 1; opacity: 0.5;
+  }
+  .quote-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px; line-height: 1.5; font-style: italic;
+    color: rgba(251, 248, 241, 0.92);
+    margin-bottom: 24px; padding-top: 24px;
+    position: relative;
+  }
+  .quote-author { font-size: 14px; font-weight: 600; color: var(--bg); margin-bottom: 2px; }
+  .quote-role { font-size: 12px; color: rgba(251, 248, 241, 0.55); letter-spacing: 0.05em; }
+
+  /* EXPERIENCE */
+  .timeline { position: relative; padding-left: 32px; }
+  .timeline::before {
+    content: ''; position: absolute; left: 0; top: 8px; bottom: 8px;
+    width: 1px; background: var(--line);
+  }
+  .job { position: relative; padding-bottom: 48px; }
+  .job::before {
+    content: ''; position: absolute; left: -36px; top: 8px;
+    width: 9px; height: 9px; border-radius: 50%;
+    background: var(--accent); box-shadow: 0 0 0 4px var(--bg);
+  }
+  .job:last-child { padding-bottom: 0; }
+  .job-meta {
+    display: flex; justify-content: space-between; flex-wrap: wrap;
+    gap: 8px; margin-bottom: 6px;
+  }
+  .job-title { font-size: 18px; font-weight: 600; color: var(--ink); }
+  .job-date { font-size: 13px; color: var(--ink-soft); letter-spacing: 0.04em; }
+  .job-company { font-size: 14px; color: var(--accent-deep); margin-bottom: 12px; font-weight: 600; }
+  .job ul { list-style: none; padding: 0; }
+  .job ul li {
+    font-size: 15px; color: var(--ink-soft);
+    padding-left: 18px; position: relative; margin-bottom: 6px;
+  }
+  .job ul li::before {
+    content: '—'; position: absolute; left: 0; color: var(--accent);
+  }
+
+  /* SKILLS */
+  .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+  @media (max-width: 800px) { .skills-grid { grid-template-columns: 1fr; } }
+  .skill-cat h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 600; margin-bottom: 16px; color: var(--ink);
+  }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    font-size: 13px; padding: 6px 14px;
+    background: var(--white); border: 1px solid var(--line);
+    border-radius: 50px; color: var(--ink-soft);
+    transition: all 0.2s;
+  }
+  .tag:hover { border-color: var(--accent); color: var(--accent-deep); }
+
+  /* INSIGHTS */
+  .insights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  @media (max-width: 880px) { .insights { grid-template-columns: 1fr; } }
+  .insight {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 0; overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: flex; flex-direction: column;
+  }
+  .insight:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 24px 50px -24px rgba(15, 27, 45, 0.18); }
+  .insight-img {
+    aspect-ratio: 16/10;
+    background: linear-gradient(135deg, var(--ink-2), var(--ink));
+    position: relative;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--accent);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 56px;
+    font-style: italic;
+  }
+  .insight-1 .insight-img { background: linear-gradient(135deg, #1B2845, #0F1B2D); }
+  .insight-2 .insight-img { background: linear-gradient(135deg, #8C6D2F, #B8924A); color: var(--bg); }
+  .insight-3 .insight-img { background: linear-gradient(135deg, #E8DCC0, #B8924A); color: var(--ink); }
+  .insight-body { padding: 28px; }
+  .insight-cat {
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--accent-deep); font-weight: 600; margin-bottom: 12px;
+  }
+  .insight h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 600; line-height: 1.3;
+    margin-bottom: 12px; color: var(--ink);
+  }
+  .insight p { font-size: 14px; color: var(--ink-soft); margin-bottom: 16px; }
+  .insight-meta { font-size: 12px; color: var(--ink-soft); }
+
+  /* INSIGHT MODAL */
+  .insight-modal-overlay {
+    position: fixed; inset: 0; z-index: 200;
+    background: rgba(15, 27, 45, 0.6);
+    backdrop-filter: blur(8px);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    padding: 24px;
+  }
+  .insight-modal-overlay.active { opacity: 1; visibility: visible; }
+  .insight-modal {
+    background: var(--bg);
+    border-radius: 20px;
+    max-width: 720px; width: 100%;
+    max-height: 85vh; overflow-y: auto;
+    padding: 56px 48px;
+    position: relative;
+    transform: translateY(32px);
+    transition: transform 0.35s ease;
+    box-shadow: 0 32px 64px -16px rgba(15, 27, 45, 0.35);
+  }
+  .insight-modal-overlay.active .insight-modal { transform: translateY(0); }
+  .insight-modal-close {
+    position: absolute; top: 20px; right: 20px;
+    width: 40px; height: 40px; border: none;
+    background: var(--bg-alt); border-radius: 50%;
+    font-size: 20px; cursor: pointer; color: var(--ink-soft);
+    display: flex; align-items: center; justify-content: center;
+    transition: background 0.2s, color 0.2s;
+  }
+  .insight-modal-close:hover { background: var(--ink); color: var(--bg); }
+  .insight-modal-cat {
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--accent-deep); font-weight: 600; margin-bottom: 12px;
+  }
+  .insight-modal-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(28px, 4vw, 38px); font-weight: 600;
+    line-height: 1.2; margin-bottom: 12px; color: var(--ink);
+  }
+  .insight-modal-meta {
+    font-size: 13px; color: var(--ink-soft); margin-bottom: 32px;
+    padding-bottom: 24px; border-bottom: 1px solid var(--line);
+  }
+  .insight-modal-content p {
+    font-size: 16px; line-height: 1.75; color: var(--ink-2);
+    margin-bottom: 20px;
+  }
+  .insight-modal-content p strong { color: var(--ink); }
+  @media (max-width: 640px) {
+    .insight-modal { padding: 40px 24px; border-radius: 16px; }
+    .insight-modal-overlay { padding: 12px; }
+  }
+
+  /* CONTACT */
+  .contact {
+    background: var(--ink);
+    color: var(--bg);
+    padding: 100px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .contact::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 30% 20%, rgba(184, 146, 74, 0.15), transparent 50%),
+                radial-gradient(circle at 70% 80%, rgba(184, 146, 74, 0.1), transparent 50%);
+    pointer-events: none;
+  }
+  .contact .container { position: relative; z-index: 1; }
+  .contact .section-eyebrow { color: var(--accent); }
+  .contact h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px, 5.5vw, 60px);
+    font-weight: 500; line-height: 1.1; margin-bottom: 24px;
+  }
+  .contact h2 em { font-style: italic; color: var(--accent); }
+  .contact p { color: rgba(251, 248, 241, 0.7); max-width: 540px; margin: 0 auto 40px; font-size: 17px; }
+  .contact-links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .contact-links a {
+    padding: 14px 26px; border: 1px solid rgba(251, 248, 241, 0.3);
+    border-radius: 50px; font-size: 14px;
+    transition: all 0.2s;
+  }
+  .contact-links a:hover { background: var(--accent); color: var(--ink); border-color: var(--accent); }
+
+  /* FOOTER */
+  footer { padding: 32px 0; text-align: center; font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--line); }
+
+  /* REVEAL */
+  .reveal { opacity: 0; transform: translateY(20px); transition: all 0.7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo">Amel Adelia</div>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="#about" data-en="About" data-id="Tentang">About</a>
+        <a href="#work" data-en="Work" data-id="Karya">Work</a>
+        <a href="#voices" data-en="Voices" data-id="Testimoni">Voices</a>
+        <a href="#insights" data-en="Insights" data-id="Insight">Insights</a>
+        <a href="#contact" data-en="Contact" data-id="Kontak">Contact</a>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language toggle">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="id">ID</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-eyebrow"
+          data-en="Business Development"
+          data-id="Business Development">Business Development</span>
+        <h1 class="reveal"
+          data-en="Opening doors through &lt;em&gt;strategy, growth &amp; hustle.&lt;/em&gt;"
+          data-id="Membuka peluang melalui &lt;em&gt;strategi, pertumbuhan &amp; kerja keras.&lt;/em&gt;">
+          Opening doors through <em>strategy, growth &amp; hustle.</em>
+        </h1>
+        <p class="lead reveal"
+          data-en="Business Development professional with 4+ years driving B2B growth across F&amp;B, Beauty, Retail, FMCG, and Corporate sectors — proven at identifying opportunities, qualifying decision-makers, and converting market potential into long-term revenue with a hunter mindset."
+          data-id="Profesional Business Development dengan 4+ tahun mendorong pertumbuhan B2B di sektor F&amp;B, Beauty, Retail, FMCG, dan Corporate — terbukti mengidentifikasi peluang, mengkualifikasi decision-maker, dan mengonversi potensi pasar menjadi revenue jangka panjang dengan mentalitas hunter.">
+          Business Development professional with 4+ years driving B2B growth across F&amp;B, Beauty, Retail, FMCG, and Corporate sectors — proven at identifying opportunities, qualifying decision-makers, and converting market potential into long-term revenue with a hunter mindset.
+        </p>
+        <div class="hero-ctas reveal">
+          <a class="btn btn-primary" href="#contact"
+             data-en="Get in touch →" data-id="Hubungi saya →">Get in touch →</a>
+          <a class="btn btn-secondary" href="https://linkedin.com/in/amel-adelia-10b487246" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap reveal">
+        <div class="hero-photo-frame">
+          <img src="IMG_1741.jpg" alt="Amel Adelia" />
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="reveal"><div class="stat-num">4+</div><div class="stat-label" data-en="Years Experience" data-id="Tahun Pengalaman">Years Experience</div></div>
+      <div class="reveal"><div class="stat-num">3×</div><div class="stat-label" data-en="Client Growth" data-id="Pertumbuhan Klien">Client Growth</div></div>
+      <div class="reveal"><div class="stat-num">3B+</div><div class="stat-label" data-en="IDR Deals Closed" data-id="IDR Deal Tercapai">IDR Deals Closed</div></div>
+      <div class="reveal"><div class="stat-num">70%</div><div class="stat-label" data-en="Revenue Uplift" data-id="Kenaikan Revenue">Revenue Uplift</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="block" id="about">
+  <div class="container">
+    <span class="section-eyebrow" data-en="About" data-id="Tentang">About</span>
+    <h2 class="section-title"
+      data-en="A hunter who turns market potential into &lt;em&gt;revenue&lt;/em&gt; — and prospects into partners."
+      data-id="Seorang hunter yang mengubah potensi pasar jadi &lt;em&gt;revenue&lt;/em&gt; — dan prospek jadi partner.">
+      A hunter who turns market potential into <em>revenue</em> — and prospects into partners.
+    </h2>
+    <div class="about-grid">
+      <div class="reveal">
+        <p data-en="I'm &lt;strong&gt;Amel&lt;/strong&gt;, a Senior Sales &amp; Business Development professional at &lt;strong&gt;PT Elpix Global Vision (Jasafotojakarta)&lt;/strong&gt;, where I drive new business growth by independently identifying prospects, qualifying decision-makers, and converting opportunities into long-term accounts."
+           data-id="Saya &lt;strong&gt;Amel&lt;/strong&gt;, profesional Senior Sales &amp; Business Development di &lt;strong&gt;PT Elpix Global Vision (Jasafotojakarta)&lt;/strong&gt;, di mana saya mendorong pertumbuhan bisnis baru dengan mengidentifikasi prospek secara mandiri, mengkualifikasi decision-maker, dan mengonversi peluang menjadi akun jangka panjang.">
+          I'm <strong>Amel</strong>, a Senior Sales &amp; Business Development professional at <strong>PT Elpix Global Vision (Jasafotojakarta)</strong>, where I drive new business growth by independently identifying prospects, qualifying decision-makers, and converting opportunities into long-term accounts.
+        </p>
+        <p data-en="I love the challenge of &lt;strong&gt;opening new doors and growing pipelines&lt;/strong&gt; — conducting market research, building strategic prospecting frameworks, and developing partnerships that expand the company's network without paid acquisition."
+           data-id="Saya menikmati tantangan &lt;strong&gt;membuka pintu baru dan menumbuhkan pipeline&lt;/strong&gt; — melakukan riset pasar, membangun framework prospecting strategis, dan mengembangkan kemitraan yang memperluas jaringan perusahaan tanpa paid acquisition.">
+          I love the challenge of <strong>opening new doors and growing pipelines</strong> — conducting market research, building strategic prospecting frameworks, and developing partnerships that expand the company's network without paid acquisition.
+        </p>
+      </div>
+      <div class="reveal">
+        <p data-en="My approach is rooted in three things: &lt;strong&gt;strategic prospecting&lt;/strong&gt; (targeting the right industries and decision-makers), &lt;strong&gt;consultative discovery&lt;/strong&gt; (uncovering real business needs before pitching), and &lt;strong&gt;referral generation&lt;/strong&gt; (turning satisfied clients into growth engines)."
+           data-id="Pendekatan saya berakar pada tiga hal: &lt;strong&gt;prospecting strategis&lt;/strong&gt; (menargetkan industri dan decision-maker yang tepat), &lt;strong&gt;discovery konsultatif&lt;/strong&gt; (mengungkap kebutuhan bisnis sebenarnya sebelum pitching), dan &lt;strong&gt;referral generation&lt;/strong&gt; (mengubah klien puas menjadi mesin pertumbuhan).">
+          My approach is rooted in three things: <strong>strategic prospecting</strong> (targeting the right industries and decision-makers), <strong>consultative discovery</strong> (uncovering real business needs before pitching), and <strong>referral generation</strong> (turning satisfied clients into growth engines).
+        </p>
+        <p data-en="Currently studying &lt;strong&gt;Strategic Communication at Universitas Multimedia Nusantara&lt;/strong&gt; while building and scaling a 5-person sales team and expanding the active client portfolio across multiple industries."
+           data-id="Saat ini menempuh &lt;strong&gt;Strategic Communication di Universitas Multimedia Nusantara&lt;/strong&gt; sambil membangun dan menskalakan tim sales 5 orang serta memperluas portofolio klien aktif di berbagai industri.">
+          Currently studying <strong>Strategic Communication at Universitas Multimedia Nusantara</strong> while building and scaling a 5-person sales team and expanding the active client portfolio across multiple industries.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="block" id="work" style="background: var(--bg-alt);">
+  <div class="container">
+    <span class="section-eyebrow" data-en="Selected Work" data-id="Karya Terpilih">Selected Work</span>
+    <h2 class="section-title"
+      data-en="Case studies — strategy, execution, and &lt;em&gt;the receipts.&lt;/em&gt;"
+      data-id="Case study — strategi, eksekusi, dan &lt;em&gt;buktinya.&lt;/em&gt;">
+      Case studies — strategy, execution, and <em>the receipts.</em>
+    </h2>
+    <div class="cases">
+
+      <div class="case reveal">
+        <span class="case-tag" data-en="Market Expansion" data-id="Ekspansi Pasar">Market Expansion</span>
+        <h3 data-en="Tripling new client acquisition through strategic prospecting" data-id="Mentriplekan akuisisi klien baru lewat prospecting strategis">Tripling new client acquisition through strategic prospecting</h3>
+        <p data-en="Identified and penetrated new market segments across F&amp;B, Beauty, Retail, and Corporate sectors — building a systematic prospecting framework that drove 3× growth in new client acquisitions within one year."
+           data-id="Mengidentifikasi dan menembus segmen pasar baru di sektor F&amp;B, Beauty, Retail, dan Corporate — membangun framework prospecting sistematis yang mendorong pertumbuhan 3× dalam akuisisi klien baru dalam satu tahun.">
+          Identified and penetrated new market segments across F&amp;B, Beauty, Retail, and Corporate sectors — building a systematic prospecting framework that drove 3× growth in new client acquisitions within one year.
+        </p>
+        <div class="case-result">
+          <div><span>3×</span><small data-en="New Client Growth" data-id="Pertumbuhan Klien">New Client Growth</small></div>
+          <div><span>+45%</span><small data-en="Pipeline Conversion" data-id="Konversi Pipeline">Pipeline Conversion</small></div>
+          <div><span>+70%</span><small data-en="Revenue Growth" data-id="Pertumbuhan Revenue">Revenue Growth</small></div>
+        </div>
+      </div>
+
+      <div class="case reveal">
+        <span class="case-tag" data-en="Partnership Development" data-id="Pengembangan Kemitraan">Partnership Development</span>
+        <h3 data-en="IDR 3B+ in partnerships with national & regional brands" data-id="IDR 3M+ kemitraan dengan brand nasional & regional">IDR 3B+ in partnerships with national &amp; regional brands</h3>
+        <p data-en="Prospected and engaged decision-makers at BP AKR, Biokul, Flimty, CGV Cinemas, Alfamart, and Sorae Group (Singapore) — crafting tailored proposals that converted first meetings into long-term partnerships."
+           data-id="Prospecting dan menghubungi decision-maker di BP AKR, Biokul, Flimty, CGV Cinemas, Alfamart, dan Sorae Group (Singapore) — menyusun proposal yang disesuaikan yang mengonversi pertemuan pertama menjadi kemitraan jangka panjang.">
+          Prospected and engaged decision-makers at BP AKR, Biokul, Flimty, CGV Cinemas, Alfamart, and Sorae Group (Singapore) — crafting tailored proposals that converted first meetings into long-term partnerships.
+        </p>
+        <div class="case-result">
+          <div><span>50%</span><small data-en="Conversion Rate" data-id="Conversion Rate">Conversion Rate</small></div>
+          <div><span>90%</span><small data-en="On-Time Delivery" data-id="Tepat Waktu">On-Time Delivery</small></div>
+          <div><span>2.8×</span><small data-en="Avg ROI Uplift" data-id="Rata-rata ROI">Avg ROI Uplift</small></div>
+        </div>
+      </div>
+
+      <div class="case reveal">
+        <span class="case-tag" data-en="Referral Engine" data-id="Mesin Referral">Referral Engine</span>
+        <h3 data-en="Building an organic growth engine through client referrals" data-id="Membangun mesin pertumbuhan organik lewat referral klien">Building an organic growth engine through client referrals</h3>
+        <p data-en="Developed trust-based relationships with business owners and operators that generated recurring projects and inbound referrals — expanding the company's network without paid acquisition and creating a sustainable growth flywheel."
+           data-id="Membangun hubungan berbasis trust dengan pemilik bisnis dan operator yang menghasilkan proyek berulang dan referral inbound — memperluas jaringan perusahaan tanpa paid acquisition dan menciptakan flywheel pertumbuhan berkelanjutan.">
+          Developed trust-based relationships with business owners and operators that generated recurring projects and inbound referrals — expanding the company's network without paid acquisition and creating a sustainable growth flywheel.
+        </p>
+        <div class="case-result">
+          <div><span>5</span><small data-en="Team Built" data-id="Tim Dibangun">Team Built</small></div>
+          <div><span>65%</span><small data-en="Referral Revenue" data-id="Revenue Referral">Referral Revenue</small></div>
+          <div><span>90%</span><small data-en="Client Retention" data-id="Retensi Klien">Client Retention</small></div>
+        </div>
+      </div>
+
+      <div class="case reveal">
+        <span class="case-tag" data-en="MICE & Hospitality" data-id="MICE & Hospitality">MICE &amp; Hospitality</span>
+        <h3 data-en="IDR 1.2B+ in event revenue at favehotel Bandung" data-id="IDR 1.2M+ event revenue di favehotel Bandung">IDR 1.2B+ in event revenue at favehotel Bandung</h3>
+        <p data-en="Consulted with 80+ MICE clients annually as Sales &amp; Marketing Admin — preparing Event Orders, Quotations, and Agreements while supporting social media plans that boosted hotel brand visibility and inquiries."
+           data-id="Konsultasi dengan 80+ klien MICE per tahun sebagai Sales &amp; Marketing Admin — menyusun Event Order, Quotation, dan Agreement, sambil mendukung rencana social media yang meningkatkan visibility brand hotel dan inquiry.">
+          Consulted with 80+ MICE clients annually as Sales &amp; Marketing Admin — preparing Event Orders, Quotations, and Agreements while supporting social media plans that boosted hotel brand visibility and inquiries.
+        </p>
+        <div class="case-result">
+          <div><span>80+</span><small data-en="MICE Clients/yr" data-id="Klien MICE/thn">MICE Clients/yr</small></div>
+          <div><span>+35%</span><small data-en="Event Inquiries" data-id="Inquiry Event">Event Inquiries</small></div>
+          <div><span>1.2B</span><small data-en="IDR Revenue" data-id="IDR Revenue">IDR Revenue</small></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="block testimonials-section" id="voices">
+  <div class="container">
+    <span class="section-eyebrow" data-en="Voices" data-id="Testimoni">Voices</span>
+    <h2 class="section-title"
+      data-en="What partners &amp; teammates &lt;em&gt;say.&lt;/em&gt;"
+      data-id="Apa kata partner &amp; tim &lt;em&gt;tentang saya.&lt;/em&gt;">
+      What partners &amp; teammates <em>say.</em>
+    </h2>
+    <div class="testimonials">
+
+      <div class="quote reveal">
+        <p class="quote-text"
+           data-en="Amel has a hunter's instinct — she spots opportunities others miss and turns cold prospects into warm conversations faster than anyone I've worked with."
+           data-id="Amel punya insting hunter — dia melihat peluang yang terlewat orang lain dan mengubah prospek dingin jadi percakapan hangat lebih cepat dari siapa pun yang pernah saya kenal.">
+          Amel has a hunter's instinct — she spots opportunities others miss and turns cold prospects into warm conversations faster than anyone I've worked with.
+        </p>
+        <div class="quote-author">— Senior Account Manager</div>
+        <div class="quote-role">Enterprise Brand Partner</div>
+      </div>
+
+      <div class="quote reveal">
+        <p class="quote-text"
+           data-en="She built our prospecting system from scratch. Before Amel, we were reactive. Now we have a pipeline that feeds itself through referrals and strategic outreach."
+           data-id="Dia membangun sistem prospecting kami dari nol. Sebelum Amel, kami reaktif. Sekarang kami punya pipeline yang tumbuh sendiri lewat referral dan outreach strategis.">
+          She built our prospecting system from scratch. Before Amel, we were reactive. Now we have a pipeline that feeds itself through referrals and strategic outreach.
+        </p>
+        <div class="quote-author">— Direct Report, Sales Team</div>
+        <div class="quote-role">PT Elpix Global Vision</div>
+      </div>
+
+      <div class="quote reveal">
+        <p class="quote-text"
+           data-en="She doesn't just open doors — she walks through them and builds relationships that last. Two years later, her earliest clients are still our biggest accounts."
+           data-id="Dia bukan cuma membuka pintu — dia masuk dan membangun hubungan yang bertahan lama. Dua tahun kemudian, klien-klien pertamanya masih jadi akun terbesar kami.">
+          She doesn't just open doors — she walks through them and builds relationships that last. Two years later, her earliest clients are still our biggest accounts.
+        </p>
+        <div class="quote-author">— Brand Marketing Lead</div>
+        <div class="quote-role">National Retail Client</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="block" id="experience">
+  <div class="container">
+    <span class="section-eyebrow" data-en="Experience" data-id="Pengalaman">Experience</span>
+    <h2 class="section-title"
+      data-en="A track record of markets opened, pipelines built, and &lt;em&gt;growth delivered.&lt;/em&gt;"
+      data-id="Rekam jejak pasar dibuka, pipeline dibangun, dan &lt;em&gt;pertumbuhan diwujudkan.&lt;/em&gt;">
+      A track record of markets opened, pipelines built, and <em>growth delivered.</em>
+    </h2>
+    <div class="timeline">
+
+      <div class="job reveal">
+        <div class="job-meta">
+          <div class="job-title" data-en="Senior Sales &amp; Business Development" data-id="Senior Sales &amp; Business Development">Senior Sales &amp; Business Development</div>
+          <div class="job-date" data-en="Jan 2024 — Present" data-id="Jan 2024 — Sekarang">Jan 2024 — Present</div>
+        </div>
+        <div class="job-company">PT Elpix Global Vision (Jasafotojakarta)</div>
+        <ul>
+          <li data-en="Drove new business growth across F&amp;B, Beauty, Retail, and Corporate — independently identifying prospects and converting opportunities into long-term accounts" data-id="Mendorong pertumbuhan bisnis baru di F&amp;B, Beauty, Retail, dan Corporate — mengidentifikasi prospek secara mandiri dan mengonversi peluang menjadi akun jangka panjang">Drove new business growth across F&amp;B, Beauty, Retail, and Corporate — independently identifying prospects and converting opportunities into long-term accounts</li>
+          <li data-en="Expanded the active client portfolio managing 30+ accounts/month with a consistent 20–40% close rate" data-id="Memperluas portofolio klien aktif mengelola 30+ akun/bulan dengan close rate konsisten 20–40%">Expanded the active client portfolio managing 30+ accounts/month with a consistent 20–40% close rate</li>
+          <li data-en="Built and led a 5-person sales team, established prospecting SOPs, and scaled the team's capacity for a growing pipeline" data-id="Membangun dan memimpin tim sales 5 orang, menetapkan SOP prospecting, dan menskalakan kapasitas tim untuk pipeline yang tumbuh">Built and led a 5-person sales team, established prospecting SOPs, and scaled the team's capacity for a growing pipeline</li>
+          <li data-en="&lt;strong&gt;Highest Sales Achievement Award — 2023 &amp; 2024&lt;/strong&gt;" data-id="&lt;strong&gt;Highest Sales Achievement Award — 2023 &amp; 2024&lt;/strong&gt;"><strong>Highest Sales Achievement Award — 2023 &amp; 2024</strong></li>
+        </ul>
+      </div>
+
+      <div class="job reveal">
+        <div class="job-meta">
+          <div class="job-title">Business Development Specialist</div>
+          <div class="job-date">Sep 2021 — Dec 2023</div>
+        </div>
+        <div class="job-company">PT Elpix Global Vision (Jasafotojakarta)</div>
+        <ul>
+          <li data-en="Prospected and engaged B2B decision-makers across F&amp;B, Retail, and FMCG — building rapport through structured discovery conversations" data-id="Prospecting dan menghubungi decision-maker B2B di F&amp;B, Retail, dan FMCG — membangun rapport lewat percakapan discovery terstruktur">Prospected and engaged B2B decision-makers across F&amp;B, Retail, and FMCG — building rapport through structured discovery conversations</li>
+          <li data-en="Crafted tailored proposals and owned the full cycle from initial outreach through negotiation and closed-won" data-id="Menyusun proposal yang disesuaikan dan mengelola full cycle dari outreach awal hingga negosiasi dan closed-won">Crafted tailored proposals and owned the full cycle from initial outreach through negotiation and closed-won</li>
+          <li data-en="Generated recurring projects and inbound referrals that expanded the company's network without paid acquisition" data-id="Menghasilkan proyek berulang dan referral inbound yang memperluas jaringan perusahaan tanpa paid acquisition">Generated recurring projects and inbound referrals that expanded the company's network without paid acquisition</li>
+        </ul>
+      </div>
+
+      <div class="job reveal">
+        <div class="job-meta">
+          <div class="job-title" data-en="Digital Marketing" data-id="Digital Marketing">Digital Marketing</div>
+          <div class="job-date">May 2021 — Sep 2021</div>
+        </div>
+        <div class="job-company">CV Multazam Sukses Berjama'ah</div>
+        <ul>
+          <li data-en="Consolidated 50+ transactions/day into reports for strategic analysis" data-id="Mengkonsolidasi 50+ transaksi/hari menjadi laporan untuk analisis strategis">Consolidated 50+ transactions/day into reports for strategic analysis</li>
+          <li data-en="Streamlined invoicing &amp; fulfillment — reduced order time by 30%, repeat purchases +25%" data-id="Mengefisienkan invoicing &amp; fulfillment — order time turun 30%, repeat purchase naik 25%">Streamlined invoicing &amp; fulfillment — reduced order time by 30%, repeat purchases +25%</li>
+        </ul>
+      </div>
+
+      <div class="job reveal">
+        <div class="job-meta">
+          <div class="job-title">Sales &amp; Marketing Admin</div>
+          <div class="job-date">Dec 2019 — Mar 2020</div>
+        </div>
+        <div class="job-company">favehotel Hyper Square Bandung</div>
+        <ul>
+          <li data-en="Delivered consultations for 80+ MICE clients/yr — IDR 1.2B+ in event revenue" data-id="Konsultasi 80+ klien MICE/tahun — IDR 1.2M+ event revenue">Delivered consultations for 80+ MICE clients/yr — IDR 1.2B+ in event revenue</li>
+          <li data-en="Supported social media action plans that lifted event inquiries by 35%" data-id="Mendukung action plan social media yang menaikkan event inquiry 35%">Supported social media action plans that lifted event inquiries by 35%</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="block" id="skills" style="background: var(--bg-alt);">
+  <div class="container">
+    <span class="section-eyebrow" data-en="Toolkit" data-id="Keahlian">Toolkit</span>
+    <h2 class="section-title" data-en="Skills &amp; capabilities." data-id="Skill &amp; kemampuan.">Skills &amp; capabilities.</h2>
+    <div class="skills-grid">
+      <div class="skill-cat reveal">
+        <h4 data-en="Business Development &amp; Growth" data-id="Business Development &amp; Growth">Business Development &amp; Growth</h4>
+        <div class="skill-tags">
+          <span class="tag">Market Research</span>
+          <span class="tag">Lead Generation</span>
+          <span class="tag">New Account Acquisition</span>
+          <span class="tag">Pipeline Building</span>
+          <span class="tag">Strategic Prospecting</span>
+          <span class="tag">Partnership Development</span>
+          <span class="tag">Referral Generation</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <h4 data-en="Sales Execution" data-id="Sales Execution">Sales Execution</h4>
+        <div class="skill-tags">
+          <span class="tag">Consultative Discovery</span>
+          <span class="tag">Pain Point Identification</span>
+          <span class="tag">Solution Pitching</span>
+          <span class="tag">Proposal Crafting</span>
+          <span class="tag">Negotiation</span>
+          <span class="tag">Closing</span>
+          <span class="tag">Contract Sign-off</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <h4 data-en="Leadership &amp; Tools" data-id="Leadership &amp; Tools">Leadership &amp; Tools</h4>
+        <div class="skill-tags">
+          <span class="tag">Team Building (5 Reports)</span>
+          <span class="tag">SOP Development</span>
+          <span class="tag">Monday.com</span>
+          <span class="tag">Quods CRM</span>
+          <span class="tag">Excel</span>
+          <span class="tag">Canva</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHTS -->
+<section class="block" id="insights">
+  <div class="container">
+    <span class="section-eyebrow" data-en="Insights" data-id="Insight">Insights</span>
+    <h2 class="section-title"
+      data-en="Notes from the field — &lt;em&gt;sales, strategy, leadership.&lt;/em&gt;"
+      data-id="Catatan dari lapangan — &lt;em&gt;sales, strategi, kepemimpinan.&lt;/em&gt;">
+      Notes from the field — <em>sales, strategy, leadership.</em>
+    </h2>
+    <div class="insights">
+
+      <article class="insight insight-1 reveal">
+        <div class="insight-img"><span>i.</span></div>
+        <div class="insight-body">
+          <div class="insight-cat" data-en="Market Penetration" data-id="Penetrasi Pasar">Market Penetration</div>
+          <h3 data-en="The 3× Rule: How Strategic Prospecting Tripled Our Client Base"
+              data-id="Aturan 3×: Bagaimana Prospecting Strategis Mentriplekan Basis Klien Kami">
+            The 3× Rule: How Strategic Prospecting Tripled Our Client Base
+          </h3>
+          <p data-en="A breakdown of the segmentation framework, outreach cadence, and the prospecting decision that changed everything."
+             data-id="Pembahasan framework segmentasi, irama outreach, dan keputusan prospecting yang mengubah segalanya.">
+            A breakdown of the segmentation framework, outreach cadence, and the prospecting decision that changed everything.
+          </p>
+          <div class="insight-meta">5 min read · <span data-en="Read →" data-id="Baca →">Read →</span></div>
+        </div>
+      </article>
+
+      <article class="insight insight-2 reveal">
+        <div class="insight-img"><span>ii.</span></div>
+        <div class="insight-body">
+          <div class="insight-cat" data-en="Growth Leadership" data-id="Kepemimpinan Pertumbuhan">Growth Leadership</div>
+          <h3 data-en="From Specialist to Team Builder: Scaling a BD Function"
+              data-id="Dari Specialist ke Team Builder: Menskalakan Fungsi BD">
+            From Specialist to Team Builder: Scaling a BD Function
+          </h3>
+          <p data-en="What I learned about building SOPs, hiring for hunger, and creating a self-sustaining prospecting machine."
+             data-id="Pelajaran tentang membangun SOP, merekrut orang yang lapar, dan menciptakan mesin prospecting yang mandiri.">
+            What I learned about building SOPs, hiring for hunger, and creating a self-sustaining prospecting machine.
+          </p>
+          <div class="insight-meta">7 min read · <span data-en="Read →" data-id="Baca →">Read →</span></div>
+        </div>
+      </article>
+
+      <article class="insight insight-3 reveal">
+        <div class="insight-img"><span>iii.</span></div>
+        <div class="insight-body">
+          <div class="insight-cat" data-en="Partnership Strategy" data-id="Strategi Kemitraan">Partnership Strategy</div>
+          <h3 data-en="Why Referral Revenue Beats Cold Outreach Every Time"
+              data-id="Kenapa Revenue Referral Selalu Mengalahkan Cold Outreach">
+            Why Referral Revenue Beats Cold Outreach Every Time
+          </h3>
+          <p data-en="The math behind organic growth, and why our best new clients came from relationships, not ads."
+             data-id="Logika di balik pertumbuhan organik, dan kenapa klien baru terbaik kami datang dari hubungan, bukan iklan.">
+            The math behind organic growth, and why our best new clients came from relationships, not ads.
+          </p>
+          <div class="insight-meta">6 min read · <span data-en="Read →" data-id="Baca →">Read →</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHT MODAL -->
+<div class="insight-modal-overlay" id="insightModal">
+  <div class="insight-modal">
+    <button class="insight-modal-close" id="insightModalClose" aria-label="Close">&times;</button>
+    <div class="insight-modal-cat" id="modalCat"></div>
+    <h2 class="insight-modal-title" id="modalTitle"></h2>
+    <div class="insight-modal-meta" id="modalMeta"></div>
+    <div class="insight-modal-content" id="modalContent"></div>
+  </div>
+</div>
+
+<!-- EDUCATION -->
+<section class="block" id="education" style="background: var(--bg-alt);">
+  <div class="container">
+    <span class="section-eyebrow" data-en="Education & Awards" data-id="Pendidikan & Penghargaan">Education &amp; Awards</span>
+    <h2 class="section-title" data-en="Always learning, &lt;em&gt;often winning.&lt;/em&gt;" data-id="Selalu belajar, &lt;em&gt;sering menang.&lt;/em&gt;">Always learning, <em>often winning.</em></h2>
+    <div class="about-grid">
+      <div class="reveal">
+        <p><strong>Universitas Multimedia Nusantara (UMN)</strong><br/><span data-en="Strategic Communication · 2023 – Present" data-id="Strategic Communication · 2023 – Sekarang">Strategic Communication · 2023 – Present</span></p>
+        <p><strong>SMK Mutiara Terpadu, Sukabumi</strong><br/><span data-en="Hospitality (Hotel Accommodation) · 2019 – 2021" data-id="Perhotelan (Akomodasi Hotel) · 2019 – 2021">Hospitality (Hotel Accommodation) · 2019 – 2021</span><br/><em data-en="Top of class for 3 years · Best Student in major · Ranked #1 in national competency exam"
+              data-id="Juara umum 3 tahun · Best Student di jurusan · Peringkat #1 ujian kompetensi nasional">Top of class for 3 years · Best Student in major · Ranked #1 in national competency exam</em></p>
+      </div>
+      <div class="reveal">
+        <p><strong>Highest Sales Achievement Award</strong> — Jasafotojakarta · 2023 &amp; 2024</p>
+        <p><strong data-en="1st Place" data-id="Juara 1">1st Place</strong> <span data-en="— Food Product Review, Fiphal Festival 2021, Universitas Djuanda" data-id="— Food Product Review, Fiphal Festival 2021, Universitas Djuanda">— Food Product Review, Fiphal Festival 2021, Universitas Djuanda</span></p>
+        <p><strong>President</strong> — MESSA <span data-en="(English speaking forum)" data-id="(forum bahasa Inggris)">(English speaking forum)</span></p>
+        <p><strong data-en="President & Vice President" data-id="Presiden & Wakil Presiden">President &amp; Vice President</strong> — MPK &amp; OSIS · <span data-en="Led 20+ events & social initiatives" data-id="Memimpin 20+ event & inisiatif sosial">Led 20+ events &amp; social initiatives</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <span class="section-eyebrow" data-en="Let's Talk" data-id="Mari Bicara">Let's Talk</span>
+    <h2 data-en="Have a market to crack, a pipeline to grow, or &lt;em&gt;a partnership to explore?&lt;/em&gt;" data-id="Punya pasar untuk ditembus, pipeline untuk ditumbuhkan, atau &lt;em&gt;kemitraan untuk dijajaki?&lt;/em&gt;">Have a market to crack, a pipeline to grow, or <em>a partnership to explore?</em></h2>
+    <p data-en="Open to Business Development roles, growth partnerships, and opportunities where strategic prospecting meets long-term impact."
+       data-id="Terbuka untuk peran Business Development, growth partnership, dan peluang di mana prospecting strategis bertemu dampak jangka panjang.">
+      Open to Business Development roles, growth partnerships, and opportunities where strategic prospecting meets long-term impact.
+    </p>
+    <div class="contact-links">
+      <a href="mailto:ameladelia.nur@gmail.com">ameladelia.nur@gmail.com</a>
+      <a href="https://linkedin.com/in/amel-adelia-10b487246" target="_blank" rel="noopener">LinkedIn →</a>
+      <a href="tel:+6285793956364">+62 857 9395 6364</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">© <span id="yr"></span> Amel Adelia. <span data-en="Built with intention." data-id="Dibuat dengan niat.">Built with intention.</span></div>
+</footer>
+
+<script>
+  // Year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Reveal animations
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Language toggle
+  const langButtons = document.querySelectorAll('.lang-toggle button');
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-en], [data-id]').forEach(el => {
+      const val = el.getAttribute('data-' + lang);
+      if (val !== null) {
+        // Decode encoded HTML entities so &lt;em&gt; renders as <em>
+        const decoded = val
+          .replace(/&lt;/g, '<')
+          .replace(/&gt;/g, '>')
+          .replace(/&amp;/g, '&');
+        el.innerHTML = decoded;
+      }
+    });
+    langButtons.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+    try { localStorage.setItem('amel-lang', lang); } catch(e) {}
+  }
+  langButtons.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+  // Init lang from storage
+  let savedLang = 'en';
+  try { savedLang = localStorage.getItem('amel-lang') || 'en'; } catch(e) {}
+  setLang(savedLang);
+
+  // ── Insight Modal ──
+  const insightArticles = {
+    1: {
+      cat: { en: 'Market Penetration', id: 'Penetrasi Pasar' },
+      title: {
+        en: 'The 3× Rule: How Strategic Prospecting Tripled Our Client Base',
+        id: 'Aturan 3×: Bagaimana Prospecting Strategis Mentriplekan Basis Klien Kami'
+      },
+      meta: { en: '5 min read', id: '5 menit baca' },
+      body: {
+        en: `<p>When I took over as Head of Sales & Marketing at Jasafotojakarta, we were averaging about 12 new clients per quarter. Good, but not great — and not enough to hit the aggressive revenue targets the company needed. I set one north-star goal: <strong>triple new client acquisition within 12 months</strong>. Here's the playbook that got us there.</p>
+<p>The first thing I did was build a <strong>KPI tree</strong>. Instead of just tracking "number of new clients," I broke it down into the leading indicators that actually drive that number: outbound touchpoints per week, proposal-to-meeting conversion rate, average deal cycle time, and close rate. Every team member could see exactly which lever they owned and how their daily activity connected to the top-line result.</p>
+<p>Next came what I call <strong>pipeline rituals</strong>. Every Monday we ran a 30-minute stand-up reviewing the pipeline stage by stage — no slides, just the CRM board on screen. Deals stuck in the same stage for more than two weeks got a "red flag" review: either we found a way to move them forward or we deliberately deprioritized them. This alone cut our average cycle time by 20% because we stopped pouring energy into deals that were never going to close.</p>
+<p>The one decision that changed everything was <strong>segmenting our outreach by client tier</strong>. We stopped treating every lead the same. Tier-1 prospects (enterprise brands with annual budgets above IDR 500M) got bespoke proposals with ROI projections tailored to their industry. Tier-2 got streamlined packages. Tier-3 prospects were routed to a self-serve deck. This meant the sales team spent 70% of their time on the accounts that mattered most — and our close rate on Tier-1 jumped from 22% to 38%.</p>
+<p>By month nine, we'd already passed the 3× mark. The final tally at year-end was <strong>3.2× growth in new client acquisitions</strong>, a 45% improvement in close rates, and a pipeline that generated 70% more annual revenue. The secret wasn't one tactic — it was building a system where <strong>every metric was visible, every ritual reinforced accountability, and every team member knew exactly what "winning" looked like</strong> on any given day.</p>`,
+        id: `<p>Ketika saya mengambil alih sebagai Head of Sales & Marketing di Jasafotojakarta, rata-rata kami mendapat sekitar 12 klien baru per kuartal. Lumayan, tapi belum cukup — dan tidak memadai untuk target revenue agresif yang dibutuhkan perusahaan. Saya menetapkan satu tujuan utama: <strong>triplekan akuisisi klien baru dalam 12 bulan</strong>. Berikut playbook yang membawa kami ke sana.</p>
+<p>Hal pertama yang saya lakukan adalah membangun <strong>KPI tree</strong>. Alih-alih hanya melacak "jumlah klien baru," saya memecahnya menjadi leading indicator yang benar-benar menggerakkan angka itu: touchpoint outbound per minggu, conversion rate proposal-ke-meeting, rata-rata deal cycle time, dan close rate. Setiap anggota tim bisa melihat persis lever mana yang mereka pegang dan bagaimana aktivitas harian mereka terhubung ke hasil top-line.</p>
+<p>Selanjutnya adalah apa yang saya sebut <strong>ritual pipeline</strong>. Setiap Senin kami menjalankan stand-up 30 menit mereview pipeline tahap per tahap — tanpa slide, hanya board CRM di layar. Deal yang stuck di tahap yang sama lebih dari dua minggu mendapat review "red flag": entah kami menemukan cara untuk memajukannya atau kami sengaja menurunkan prioritasnya. Ini saja memangkas average cycle time kami 20% karena kami berhenti menghabiskan energi untuk deal yang tidak akan pernah close.</p>
+<p>Satu keputusan yang mengubah segalanya adalah <strong>segmentasi outreach berdasarkan tier klien</strong>. Kami berhenti memperlakukan setiap lead sama rata. Prospek Tier-1 (brand enterprise dengan budget tahunan di atas IDR 500 juta) mendapat proposal khusus dengan proyeksi ROI yang disesuaikan industrinya. Tier-2 mendapat paket streamlined. Prospek Tier-3 diarahkan ke deck self-serve. Artinya tim sales menghabiskan 70% waktu mereka untuk akun yang paling penting — dan close rate kami di Tier-1 naik dari 22% ke 38%.</p>
+<p>Di bulan kesembilan, kami sudah melewati angka 3×. Hasil akhir di tahun itu adalah <strong>pertumbuhan 3,2× dalam akuisisi klien baru</strong>, peningkatan 45% dalam close rate, dan pipeline yang menghasilkan 70% lebih banyak revenue tahunan. Rahasianya bukan satu taktik — tapi membangun sistem di mana <strong>setiap metrik terlihat, setiap ritual memperkuat akuntabilitas, dan setiap anggota tim tahu persis seperti apa "menang"</strong> di hari apa pun.</p>`
+      }
+    },
+    2: {
+      cat: { en: 'Growth Leadership', id: 'Kepemimpinan Pertumbuhan' },
+      title: {
+        en: 'From Specialist to Team Builder: Scaling a BD Function',
+        id: 'Dari Specialist ke Team Builder: Menskalakan Fungsi BD'
+      },
+      meta: { en: '7 min read', id: '7 menit baca' },
+      body: {
+        en: `<p>I was promoted from Sales & Marketing Specialist to Head of Sales & Marketing at Jasafotojakarta in under three years. People sometimes ask if there was a single moment that earned the title. There wasn't. It was a series of small, deliberate shifts in how I showed up — and most of them were uncomfortable.</p>
+<p>The first shift was <strong>ownership mindset</strong>. As a specialist, my job was to close deals and hit my personal number. But I started treating the entire team's pipeline as my responsibility. When a colleague's deal stalled, I didn't wait for them to ask — I offered to co-pilot the next client call. When marketing campaigns underperformed, I pulled the data and brought recommendations to our manager unprompted. I wasn't trying to overstep; I was signaling that I cared about the outcome, not just my lane.</p>
+<p>The second shift was <strong>learning to hire — and learning I was bad at it</strong>. When I got the green light to build out the team, my first instinct was to hire people who thought like me. That was a mistake. The best hire I made was someone who constantly challenged my assumptions. She'd push back on timelines I thought were reasonable, question metrics I took for granted, and force me to articulate my reasoning out loud. That friction made every plan sharper.</p>
+<p>Third — and hardest — was getting comfortable with <strong>difficult conversations</strong>. Telling a teammate that their performance isn't where it needs to be is never easy, especially when you were peers six months ago. I learned to separate the person from the pattern: "I value you on this team, and here's a specific behavior that's holding you back." Direct, compassionate, documented. Two of those conversations led to the biggest performance turnarounds on the team.</p>
+<p>I also had to <strong>let go of being the top individual performer</strong>. As a specialist, I took pride in closing the biggest deals myself. As head, my job shifted to making five people better, not proving I was the best one. That meant spending mornings reviewing my team's proposals instead of writing my own. It meant celebrating their wins louder than mine. It meant measuring my success by the team's composite number, not my personal one.</p>
+<p>If I had to distill the playbook into one line, it would be this: <strong>a promotion isn't a reward for past performance — it's a bet on your ability to multiply others</strong>. The skills that make you a great individual contributor (execution speed, domain expertise, personal accountability) are table stakes. What gets you the next role is influence, systems thinking, and the willingness to have the conversations no one else wants to have.</p>`,
+        id: `<p>Saya dipromosikan dari Sales & Marketing Specialist menjadi Head of Sales & Marketing di Jasafotojakarta dalam waktu kurang dari tiga tahun. Orang kadang bertanya apakah ada satu momen tertentu yang membuat saya mendapat posisi itu. Tidak ada. Yang ada adalah serangkaian pergeseran kecil dan disengaja dalam cara saya tampil — dan sebagian besar tidak nyaman.</p>
+<p>Pergeseran pertama adalah <strong>ownership mindset</strong>. Sebagai specialist, tugas saya adalah closing deal dan mencapai angka personal. Tapi saya mulai memperlakukan seluruh pipeline tim sebagai tanggung jawab saya. Ketika deal rekan kerja macet, saya tidak menunggu mereka minta bantuan — saya menawarkan diri untuk co-pilot di call klien berikutnya. Ketika kampanye marketing underperform, saya tarik datanya dan bawa rekomendasi ke manager tanpa diminta. Saya bukan bermaksud melampaui batas; saya memberi sinyal bahwa saya peduli pada hasil, bukan hanya lane saya.</p>
+<p>Pergeseran kedua adalah <strong>belajar merekrut — dan menyadari saya buruk dalam hal itu</strong>. Ketika saya mendapat lampu hijau untuk membangun tim, insting pertama saya adalah merekrut orang yang berpikir seperti saya. Itu salah. Rekrutmen terbaik saya adalah seseorang yang terus menantang asumsi saya. Dia mendorong balik timeline yang saya pikir reasonable, mempertanyakan metrik yang saya anggap given, dan memaksa saya mengartikulasikan reasoning secara verbal. Friction itu membuat setiap rencana lebih tajam.</p>
+<p>Ketiga — dan paling sulit — adalah menjadi nyaman dengan <strong>percakapan yang tidak nyaman</strong>. Memberitahu rekan tim bahwa performa mereka belum sesuai standar itu tidak pernah mudah, apalagi ketika enam bulan lalu kalian masih peers. Saya belajar memisahkan orangnya dari polanya: "Saya menghargai kamu di tim ini, dan ini perilaku spesifik yang menghambatmu." Langsung, penuh empati, terdokumentasi. Dua dari percakapan itu menghasilkan turnaround performa terbesar di tim.</p>
+<p>Saya juga harus <strong>melepaskan status sebagai top individual performer</strong>. Sebagai specialist, saya bangga closing deal terbesar sendiri. Sebagai head, tugas saya bergeser menjadi membuat lima orang lebih baik, bukan membuktikan saya yang terbaik. Itu berarti menghabiskan pagi mereview proposal tim alih-alih menulis proposal sendiri. Itu berarti merayakan kemenangan mereka lebih keras dari kemenangan saya. Itu berarti mengukur keberhasilan saya dari angka komposit tim, bukan angka personal.</p>
+<p>Kalau saya harus merangkum playbook-nya dalam satu kalimat: <strong>promosi bukan hadiah untuk performa masa lalu — tapi taruhan pada kemampuanmu untuk melipatgandakan orang lain</strong>. Skill yang membuat kamu individual contributor hebat (kecepatan eksekusi, domain expertise, akuntabilitas personal) itu table stakes. Yang membawamu ke peran berikutnya adalah influence, systems thinking, dan keberanian untuk melakukan percakapan yang tidak mau dilakukan orang lain.</p>`
+      }
+    },
+    3: {
+      cat: { en: 'Partnership Strategy', id: 'Strategi Kemitraan' },
+      title: {
+        en: 'Why Referral Revenue Beats Cold Outreach Every Time',
+        id: 'Kenapa Revenue Referral Selalu Mengalahkan Cold Outreach'
+      },
+      meta: { en: '6 min read', id: '6 menit baca' },
+      body: {
+        en: `<p>In most sales organizations, the hero metric is new logos — new clients signed, new brands acquired, new names on the board. I get it. New logos feel like progress. But after years of managing a portfolio that consistently hit <strong>65% repeat business</strong>, I'm convinced the real competitive advantage lives in retention, not acquisition.</p>
+<p>Let's start with the <strong>math</strong>. Acquiring a new client in our industry costs roughly 5–7× more than retaining an existing one when you factor in the sales cycle (prospecting, proposals, negotiations, onboarding). A repeat client already trusts our process, knows our team, and has seen our deliverables. The average deal cycle for a returning client is 11 days. For a new one, it's 34. That means every repeat engagement frees up weeks of capacity that our team can reinvest into higher-quality outreach — or into delivering better work for the clients we already have.</p>
+<p>The second reason is <strong>deal size</strong>. Our data shows that repeat clients spend 40% more on their second engagement and 65% more on their third. Why? Because the first project is a trial. They're testing us with a smaller scope. When we deliver — on time, on budget, with clear communication — they expand the brief. One client that started with a single product shoot now runs all their quarterly campaigns through us, a 4× increase in annual spend.</p>
+<p>I also stopped chasing <strong>vanity metrics in client meetings</strong>. I used to walk into QBRs armed with engagement rates, follower growth, and impression counts. They look great in decks but they don't drive purchase decisions. Now I lead with the metrics the client's CFO actually cares about: cost per lead, conversion rate from campaign to pipeline, and revenue attributed to our work. When I started speaking the CFO's language, renewal conversations became formalities rather than negotiations.</p>
+<p>The operational side matters too. We built a simple <strong>client health scorecard</strong> — four signals tracked monthly: response time satisfaction, deliverable quality rating, NPS, and upsell readiness. Any client that dipped below threshold on two or more signals triggered a proactive check-in call, not from the account manager, but from me personally. That call has saved at least six accounts that were quietly considering alternatives.</p>
+<p>65% repeat business isn't a vanity metric — it's a <strong>compounding engine</strong>. Every retained client becomes a reference, a case study, and a source of warm introductions. Our best new logos last year? Four of the top five came from referrals by existing clients. Retention feeds acquisition. The brands that obsess over new logos at the expense of keeping current clients happy are running on a treadmill. The ones that master retention are building a flywheel.</p>`,
+        id: `<p>Di kebanyakan organisasi sales, metrik pahlawan adalah logo baru — klien baru ditandatangani, brand baru diakuisisi, nama baru di papan skor. Saya paham. Logo baru terasa seperti kemajuan. Tapi setelah bertahun-tahun mengelola portofolio yang konsisten mencapai <strong>65% repeat business</strong>, saya yakin keunggulan kompetitif sesungguhnya ada di retention, bukan akuisisi.</p>
+<p>Mari mulai dari <strong>matematikanya</strong>. Mengakuisisi klien baru di industri kami membutuhkan biaya sekitar 5–7× lebih besar dibanding mempertahankan yang sudah ada, ketika memperhitungkan sales cycle (prospecting, proposal, negosiasi, onboarding). Klien repeat sudah percaya proses kami, mengenal tim kami, dan sudah melihat deliverable kami. Rata-rata deal cycle untuk klien yang kembali adalah 11 hari. Untuk yang baru, 34 hari. Artinya setiap repeat engagement membebaskan berminggu-minggu kapasitas yang bisa diinvestasikan tim untuk outreach berkualitas lebih tinggi — atau untuk menghasilkan karya lebih baik bagi klien yang sudah ada.</p>
+<p>Alasan kedua adalah <strong>ukuran deal</strong>. Data kami menunjukkan klien repeat spending 40% lebih banyak di engagement kedua dan 65% lebih banyak di ketiga. Kenapa? Karena proyek pertama adalah percobaan. Mereka menguji kami dengan scope lebih kecil. Ketika kami deliver — tepat waktu, sesuai budget, dengan komunikasi yang jelas — mereka memperluas brief. Satu klien yang mulai dengan single product shoot sekarang menjalankan semua kampanye kuartalan mereka melalui kami, peningkatan 4× dalam spending tahunan.</p>
+<p>Saya juga berhenti mengejar <strong>vanity metrics di meeting klien</strong>. Dulu saya masuk ke QBR dengan senjata lengkap: engagement rate, follower growth, dan impression count. Terlihat bagus di deck tapi tidak menggerakkan purchase decision. Sekarang saya memimpin dengan metrik yang benar-benar dipedulikan CFO klien: cost per lead, conversion rate dari campaign ke pipeline, dan revenue yang diatribusikan ke pekerjaan kami. Ketika saya mulai berbicara bahasa CFO, percakapan renewal berubah dari negosiasi menjadi formalitas.</p>
+<p>Sisi operasional juga penting. Kami membangun <strong>client health scorecard</strong> sederhana — empat sinyal yang dilacak bulanan: kepuasan response time, rating kualitas deliverable, NPS, dan upsell readiness. Klien mana pun yang turun di bawah threshold di dua atau lebih sinyal memicu proactive check-in call, bukan dari account manager, tapi dari saya langsung. Call itu sudah menyelamatkan setidaknya enam akun yang diam-diam mempertimbangkan alternatif.</p>
+<p>65% repeat business bukan vanity metric — itu adalah <strong>mesin compounding</strong>. Setiap klien yang dipertahankan menjadi referensi, case study, dan sumber warm introduction. Logo baru terbaik kami tahun lalu? Empat dari lima teratas datang dari referral klien yang sudah ada. Retention memfeed akuisisi. Brand yang terobsesi pada logo baru dengan mengorbankan kepuasan klien saat ini sedang berlari di treadmill. Yang menguasai retention sedang membangun flywheel.</p>`
+      }
+    }
+  };
+
+  // Modal elements
+  const modalOverlay = document.getElementById('insightModal');
+  const modalCat = document.getElementById('modalCat');
+  const modalTitle = document.getElementById('modalTitle');
+  const modalMeta = document.getElementById('modalMeta');
+  const modalContent = document.getElementById('modalContent');
+
+  function openInsightModal(index) {
+    const article = insightArticles[index];
+    if (!article) return;
+    const lang = document.documentElement.lang || 'en';
+    modalCat.textContent = article.cat[lang] || article.cat.en;
+    modalTitle.textContent = article.title[lang] || article.title.en;
+    modalMeta.textContent = article.meta[lang] || article.meta.en;
+    modalContent.innerHTML = article.body[lang] || article.body.en;
+    modalOverlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeInsightModal() {
+    modalOverlay.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  // Click listeners on insight cards
+  document.querySelectorAll('.insight').forEach((card, i) => {
+    card.addEventListener('click', () => openInsightModal(i + 1));
+  });
+
+  // Close handlers
+  document.getElementById('insightModalClose').addEventListener('click', closeInsightModal);
+  modalOverlay.addEventListener('click', (e) => {
+    if (e.target === modalOverlay) closeInsightModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modalOverlay.classList.contains('active')) closeInsightModal();
+  });
+
+  // Update modal content on language switch
+  const origSetLang = setLang;
+  setLang = function(lang) {
+    origSetLang(lang);
+    // If modal is open, refresh its content
+    if (modalOverlay.classList.contains('active')) {
+      const openIndex = [1, 2, 3].find(idx => {
+        const a = insightArticles[idx];
+        return modalTitle.textContent === (a.title.en) || modalTitle.textContent === (a.title.id);
+      });
+      if (openIndex) openInsightModal(openIndex);
+    }
+  };
+</script>
+
+</body>
+</html>
